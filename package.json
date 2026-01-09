@@ -1,0 +1,13 @@
+{
+  "name": "mtz-animes",
+  "version": "1.0.0",
+  "description": "Catálogo de animes MTZ",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "build": "echo 'Projeto pronto para deploy'"
+  },
+  "dependencies": {
+    "serve": "^14.2.3"
+  }
+}
